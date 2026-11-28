@@ -6,7 +6,7 @@ from enum import Enum
 class UserEnum(str, Enum):
     MADHAV = "Madhav"
     VEENA = "Veena"
-    VANDHANA = "Vandhana"
+    KRITTIKA = "Krittika"
 
 class StatusEnum(str, Enum):
     NOT_APPLIED = "Not Applied"

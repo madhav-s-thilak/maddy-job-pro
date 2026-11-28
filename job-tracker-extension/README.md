@@ -11,7 +11,7 @@ Manifest V3, plain JavaScript, no build step.
 3. The settings page opens on first install. Enter:
    - **API URL**: `http://localhost:8000` locally, or your Render URL.
    - **API key**: only if the backend has `EXTENSION_API_KEY` set (see below).
-   - **Default person**: Madhav, Veena or Vandhana.
+   - **Default person**: Madhav, Veena or Krittika.
 4. Press **Test connection**, then **Save settings**.
 
 After changing any file here, press the reload icon on the extension's card in `chrome://extensions`.

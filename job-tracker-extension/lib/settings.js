@@ -1,7 +1,7 @@
 // Extension settings, kept in chrome.storage.local (not sync: the API key is a
 // secret and should not be copied to every device signed in to the profile).
 
-export const USERS = ['Madhav', 'Veena', 'Vandhana'];
+export const USERS = ['Madhav', 'Veena', 'Krittika'];
 
 export const DEFAULT_SETTINGS = Object.freeze({
   apiUrl: 'http://localhost:8000',

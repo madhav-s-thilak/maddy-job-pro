@@ -15,7 +15,7 @@ import { Plus, RefreshCw, Search, BarChart3, Sparkles, ChevronDown, Download } f
 
 // ---------------------------------------------------------------------------
 // User switcher — top-right corner
-// Madhav is always visible. Veena & Vandhana appear only in the dropdown.
+// Madhav is always visible. Veena & Krittika appear only in the dropdown.
 // ---------------------------------------------------------------------------
 const UserSwitcher = ({ currentUser, onUserChange }) => {
   const [open, setOpen] = useState(false);
@@ -46,7 +46,7 @@ const UserSwitcher = ({ currentUser, onUserChange }) => {
         Madhav
       </button>
 
-      {/* "Other" button — reveals Veena & Vandhana in a dropdown */}
+      {/* "Other" button — reveals Veena & Krittika in a dropdown */}
       <div className="relative">
         <button
           onClick={() => setOpen(!open)}
@@ -66,7 +66,7 @@ const UserSwitcher = ({ currentUser, onUserChange }) => {
         {open && (
           <div className="absolute right-0 top-full mt-1.5 w-36 bg-white border border-slate-200 rounded-xl overflow-hidden py-1"
                style={{ boxShadow: '0 4px 12px rgba(0,0,0,0.10)' }}>
-            {['Veena', 'Vandhana'].map(u => (
+            {['Veena', 'Krittika'].map(u => (
               <button
                 key={u}
                 onClick={() => { onUserChange(u); setOpen(false); }}
