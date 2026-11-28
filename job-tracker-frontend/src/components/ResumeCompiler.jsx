@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { compilerAPI } from '../services/api';
 import { toast } from 'react-hot-toast';
+import { errorMessage } from '../lib/errorMessage';
 import {
   Brain, TrendingUp, Copy, Check, Loader2,
   ChevronDown, ChevronUp, ArrowUp, ArrowDown, Minus
@@ -59,7 +60,7 @@ const ResumeCompiler = ({ jobs }) => {
       setResult(res.data);
       toast.success('Resume compiled successfully');
     } catch (err) {
-      toast.error(err.response?.data?.detail || 'Compilation failed');
+      toast.error(errorMessage(err, 'Compilation failed'));
     } finally { setLoading(false); }
   };
 

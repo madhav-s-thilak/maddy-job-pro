@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { jobsAPI } from '../services/api';
 import { toast } from 'react-hot-toast';
 import { Search, X, Link, Loader, Briefcase, MapPin, DollarSign, PlusCircle } from 'lucide-react';
+import { errorMessage } from '../lib/errorMessage';
 
 const JobSearch = ({ currentUser, onJobAdded, onClose }) => {
   const [activeTab, setActiveTab] = useState('search');
@@ -23,7 +24,7 @@ const JobSearch = ({ currentUser, onJobAdded, onClose }) => {
       toast.success('Job extracted and saved!');
       setJobUrl(''); onJobAdded();
     } catch (err) {
-      toast.error(err.response?.data?.detail || 'Failed to extract job');
+      toast.error(errorMessage(err, 'Failed to extract job'));
     } finally { setLoadingExtract(false); }
   };
 
@@ -37,7 +38,7 @@ const JobSearch = ({ currentUser, onJobAdded, onClose }) => {
       if (!res.data.length) toast.error('No jobs found');
       else toast.success(`Found ${res.data.length} jobs`);
     } catch (err) {
-      toast.error(err.response?.data?.detail || 'Search failed');
+      toast.error(errorMessage(err, 'Search failed'));
     } finally { setLoadingSearch(false); }
   };
 

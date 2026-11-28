@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { portfolioAPI } from '../services/api';
 import { toast } from 'react-hot-toast';
+import { errorMessage } from '../lib/errorMessage';
 import {
   Github, Star, ExternalLink, CheckCircle, AlertTriangle,
   Lightbulb, Loader2, Globe, Code2, FileText
@@ -121,7 +122,7 @@ const PortfolioCritic = () => {
       const res = await portfolioAPI.analyze(githubUrl);
       setResult(res.data);
     } catch (err) {
-      toast.error(err.response?.data?.detail || 'Analysis failed — check the URL');
+      toast.error(errorMessage(err, 'Analysis failed — check the URL'));
     } finally { setLoading(false); }
   };
 
