@@ -36,7 +36,7 @@ A complete, production-ready job tracking system with **37 files** across:
 ## 📥 HOW TO DOWNLOAD ALL FILES
 
 ### Option 1: Using present_files (if available)
-The files are already in `/home/claude/` directory.
+The files are already in the project root directory.
 
 ### Option 2: Manual Copy
 Copy each file from the outputs above to your local machine.
@@ -44,7 +44,7 @@ Copy each file from the outputs above to your local machine.
 ### Option 3: Create Archive
 Run this in the terminal:
 ```bash
-cd /home/claude
+cd job-tracker
 tar -czf job-tracker-pro.tar.gz \
   README.md \
   SETUP_GUIDE.md \
